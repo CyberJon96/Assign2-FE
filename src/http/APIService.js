@@ -1,6 +1,6 @@
 import axios from 'axios';
-// Change the API_URL to the correct location of the backend API before deploying the app
-const API_URL = 'https://BuddhaJon.pythonanywhere.com/';
+// An empty base resolves API paths at the root of the frontend's origin.
+const API_URL = (process.env.VUE_APP_API_BASE_URL || '').replace(/\/+$/, '');
 
 export class APIService {
   constructor() {
