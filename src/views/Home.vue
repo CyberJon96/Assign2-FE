@@ -22,10 +22,10 @@
           <div class="card" >
             <div class="row">
               <div class="col-md-6 d-none d-xl-block d-lg-block d-md-block">
-                <img :src="require('@/assets/movie_logo.jpg')" class="img-fluid" alt="Responsive image"/>
+                <img src="../assets/movie_logo.jpg" class="img-fluid" alt="Movie camera"/>
               </div>
              <div class="col-md-6 d-md-none">
-                <img :src="require('@/assets/movie_logo.jpg')" class="img-fluid" alt="Responsive image" 
+                <img src="../assets/movie_logo.jpg" class="img-fluid" alt="Movie camera"
                 style="height: 20rem"/>
               </div>
               <div class="col-md-6">
