@@ -4,7 +4,6 @@ import { createStore } from 'vuex'
 export default createStore({
   state: {
     access: "",
-    refresh: "",
     isAuthenticated: "",
     log_user: ""
   },
@@ -17,11 +16,6 @@ export default createStore({
         state.access = localStorage.getItem("access")
       } else {
         state.access = ''
-      }
-      if (localStorage.getItem("refresh")) {
-        state.refresh = localStorage.getItem("refresh")
-      } else {
-        state.refresh = ''
       }
       if (localStorage.getItem("isAuthenticated")) {
         state.isAuthenticated = localStorage.getItem("isAuthenticated")
@@ -36,9 +30,6 @@ export default createStore({
     },
     setAccess(state, access) {
       state.access = access
-    },
-    setRefresh(state,access) {
-      state.refresh = access
     },
     setIsAuthenticated(state, value) {
       state.isAuthenticated = value

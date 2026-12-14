@@ -1,9 +1,9 @@
 import { createRouter, createWebHistory } from 'vue-router'
  import Home from '../views/Home.vue'
- import MovieList from '../components/MovieList'
- import MovieCreate from '../components/MovieCreate'
- import Auth from '../components/Auth'
- import Register from '../components/Register'
+ import MovieList from '../components/MovieList.vue'
+ import MovieCreate from '../components/MovieCreate.vue'
+ import Auth from '../components/Auth.vue'
+ import Register from '../components/Register.vue'
  
 const routes = [
    {
@@ -44,7 +44,7 @@ const routes = [
  ]
  
 const router = createRouter({
-   history: createWebHistory(process.env.BASE_URL),
+   history: createWebHistory(import.meta.env.BASE_URL),
    routes
  })
  
